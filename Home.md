@@ -2,10 +2,10 @@ Welcome to the doppelbot wiki!
 
 Here are the instructions for building the thing.
 
-1. (Bill of Materials)
-2. Frame
-3. Gantry
-4. Running the Belt
-5. Bed
-6. Wiring
-7. Conveyor Belt (optional)
+1. [[Bill of Materials]]
+2. [[Frame]]
+3. [[Gantry]]
+4. [[Running the Belt]]
+5. [[Bed]]
+6. [[Wiring]]
+7. [[Conveyor Belt]]
