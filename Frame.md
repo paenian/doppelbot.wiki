@@ -11,7 +11,7 @@ Attach the laser cut mdf top and bottom pieces. Note the endcap with the electro
 
 Attach the bottom brackets to the endcaps facing inside the frame. Holes for the z smooth rod should be aligned.
 
-tip: attached the 90 angle braces onto the extrusion before joining the 2 endcaps together. Be sure to slide the appropriate amount of t-nuts into the extrusion to complete the 90 angle bracing assembly.
+tip: attach the 90 angle braces onto the extrusion before joining the 2 endcaps together. Be sure to slide the appropriate amount of t-nuts into the extrusion to complete the 90 angle bracing assembly.
 
 (pic of angle braces, pic of extra t-nuts in the big extrusion)
 
