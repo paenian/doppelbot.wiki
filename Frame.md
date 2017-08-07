@@ -20,4 +20,6 @@ The 2 endcaps are joined together with 2020 extrusion.
 
 Start with 1 corner and join the extrusion to the endcap using the appropriate screws, through the mdf stepper panel, and with the 90 angle braces.
 
+[[/images/corner-pic.jpg]]
+
 Move to the next corner and repeat. Don't forget about t-nuts.
