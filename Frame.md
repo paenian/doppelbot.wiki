@@ -14,7 +14,7 @@ Attach the bottom brackets to the endcaps facing inside the frame. Holes for the
 
 tip: attach the 90 angle braces onto the extrusion before joining the 2 endcaps together. Be sure to slide the appropriate amount of t-nuts into the extrusion to complete the 90 angle bracing assembly.
 
-
+[[/images/angle-bracket.jpg]]
 
 The 2 endcaps are joined together with 2020 extrusion.
 
