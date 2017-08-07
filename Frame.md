@@ -2,7 +2,7 @@ The frame consists of 2 endcaps, laser cut mdf, with 2020 extrusion affixed to i
 
 tip to affix extrusion: loosely screw the t-nuts to the mounting screws along one side and slide the extrusion over the t-nuts. Finger tighten for now.
 
-Missing pic of sliding extrusion onto t-nuts.
+[[/images/affix-extrusion-tip.jpg|Slide extrusion around the t-nut]]
 
 (pic of endcaps with extrusion attached)
 
