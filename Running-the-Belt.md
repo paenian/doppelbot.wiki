@@ -4,7 +4,7 @@ Remove the top laser cut piece off the endcap that doesn't hold the electronics.
 
 Install the 4 pulleys, with the nylon spacers, to the underside of the mdf. Be sure that the large offset of the pulley is on the same side as the nylon spacer.
 
-(pic of pulley install)
+[[/images/pulley-install.jpg]]
 
 You will need the 2 printed parts, belt tensioner.stl and double clamp.stl.
 
@@ -16,6 +16,7 @@ Insert the belt through the slot on the side of the extruder gantry and use the 
 
 Take the loose end of the belt and thread it through the pulley at the side carriage.
 
+[[/images/belt-path.jpg]]
 (illustration of the path of the belt through the pulley system)
 (top pic of frame for reference)
 
