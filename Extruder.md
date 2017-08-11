@@ -1,0 +1,1 @@
+Mostly a link to E3D Wiki on the Aero for now, but this should become a splash page for the Aero, single Bowden and Chimaera hotend options.
