@@ -11,5 +11,6 @@ Here are the instructions for building the thing.
 4. [[Extruder]]
 5. [[Running the Belt]]
 6. [[Bed]]
-7. [[Electronics]]
-8. [[Print Ejection System]]
+7. [[Power Wiring]]
+8. [[Electronics]]
+9. [[Print Ejection System]]
