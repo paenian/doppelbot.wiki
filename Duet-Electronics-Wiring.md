@@ -2,4 +2,4 @@ The Duet electronics may be purchased at [duet3d.com](https://www.duet3d.com/) a
 
 The electronics run [RepRapFirmware](https://github.com/dc42/RepRapFirmware), specifically the DC42 fork maintained by David Crocker.
 
-![Picture of the Duet Wifi](/images/electronics/DuetWiFi.jpg)
+[[/images/electronics/DuetWiFi.jpg|Picture of the Duet Wifi]]
