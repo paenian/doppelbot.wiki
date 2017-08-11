@@ -13,5 +13,10 @@ Here are the instructions for building the thing.
 6. [[Bed]]
 7. [[Mounting Electronics]]
 8. [[Power Wiring]]
-8. [[Electronics Wiring]]
-10. [[Print Ejection System]]
+9. [[Electronics Wiring]]
+10. [[Firmware]]
+11. [[First Print]]
+12. [[Extrusion Calibration]]
+
+Optional Extras
+[[Print Ejection System]]
