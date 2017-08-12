@@ -4,13 +4,17 @@ tip to affix extrusion: loosely screw the t-nuts to the mounting screws along on
 
 [[/images/affix-extrusion-tip.jpg|Slide extrusion around the t-nut]]
 
-(pic of endcaps with extrusion attached)
+[[/images/endcap-extrusion.jpg]]
 
 Attach the laser cut mdf top and bottom pieces. Note the endcap with the electronics mounting holes has the top piece with x/y stepper holes, as well as the z stepper holes. Non-electronics side top piece will hold 2 more z stepper motors.
+
+[[/images/top-endcap.jpg]]
 
 [[/images/top-mdf-alignment.jpg|Note alignment of top mdf pieces]]
 
 Attach the bottom brackets to the endcaps facing inside the frame. Holes for the z smooth rod should be aligned.
+
+[[/images/bottom-endcap.jpg]]
 
 tip: attach the 90 angle braces onto the extrusion before joining the 2 endcaps together. Be sure to slide the appropriate amount of t-nuts into the extrusion to complete the 90 angle bracing assembly.
 
