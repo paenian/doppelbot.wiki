@@ -10,6 +10,8 @@ Attach the laser cut mdf top and bottom pieces. Note the endcap with the electro
 
 [[/images/top-endcap.jpg]]
 
+note: add 2 extra t-nuts to the top extrusion of the non-electronic endcap for the belt separater.
+
 [[/images/top-mdf-alignment.jpg|Note alignment of top mdf pieces]]
 
 Attach the bottom brackets to the endcaps facing inside the frame. Holes for the z smooth rod should be aligned.
