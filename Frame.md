@@ -1,3 +1,5 @@
+Building the Frame:
+
 The frame consists of 2 endcaps, laser cut mdf, with 2020 extrusion affixed to it.
 
 tip to affix extrusion: loosely screw the t-nuts to the mounting screws along one side and slide the extrusion over the t-nuts. Finger tighten for now.
