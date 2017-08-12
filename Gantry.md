@@ -5,7 +5,11 @@ Delrin wheels with bearings, spacers and washers.
 
 Assemble the gantry carriages with the bearings as pictured. Pulleys can be assembled, but allow them to be removable for the belt assembly step.
 
-(pic of partially assembled gantry carriage)
+[[/images/gantry01.jpg]]
+
+[[/images/gantry02.jpg]]
+
+[[/images/gantry03.jpg]]
 
 Mount each gantry carriage on the y axis extrusion, (the 2 top extrusions that join the end caps)
 
